@@ -1,0 +1,15 @@
+.img-col img {
+    height: 650px;
+    width: 90%;
+}
+
+.form-card {
+    background: white;
+    border: 2px solid #dee2e6;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    width: 90%;
+    max-width: 450px;
+    margin: auto;
+    padding: 2rem;
+}
